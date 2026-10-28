@@ -31,8 +31,18 @@ import gerdInChildren from "./gerd-in-children";
 import doGerdFoodTrackingAppsWork from "./do-gerd-food-tracking-apps-work";
 import bestGerdTrackingApps from "./best-gerd-tracking-apps";
 import gerdbuddyVsMysymptoms from "./gerdbuddy-vs-mysymptoms";
+import whyAcidRefluxBurns from "./why-acid-reflux-burns";
+import whyRefluxCausesChestPain from "./why-reflux-causes-chest-pain";
+import whyRefluxMakesYouCough from "./why-reflux-makes-you-cough";
+import heartburnOnEmptyStomach from "./heartburn-on-empty-stomach";
+import whyRefluxMakesYouBurp from "./why-reflux-makes-you-burp";
 
 const posts: BlogPost[] = [
+  whyAcidRefluxBurns,
+  whyRefluxCausesChestPain,
+  whyRefluxMakesYouCough,
+  heartburnOnEmptyStomach,
+  whyRefluxMakesYouBurp,
   gerdbuddyVsMysymptoms,
   bestGerdTrackingApps,
   doGerdFoodTrackingAppsWork,

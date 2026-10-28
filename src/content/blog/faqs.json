@@ -70,6 +70,71 @@
   },
 
   "posts": {
+    "why-acid-reflux-burns": {
+      "sources": ["niddk-adults", "medlineplus", "acg-guideline"],
+      "faq": [
+        {
+          "q": "Why does acid reflux burn?",
+          "a": "Stomach acid escapes up into the esophagus when the valve between them (the lower esophageal sphincter) relaxes at the wrong time. The stomach lining is built for acid, but the esophagus is not, so the acid irritates it and you feel a burn behind your breastbone."
+        },
+        {
+          "q": "Does sleeping on your left side help acid reflux?",
+          "a": "For many people, yes. Lying on the left side puts the stomach below the esophagus, and studies of nighttime acid found less acid exposure on the left side than on the right side or back. Raising the head of the bed 6 to 8 inches also helps."
+        }
+      ]
+    },
+    "why-reflux-causes-chest-pain": {
+      "sources": ["niddk-adults", "medlineplus", "acg-guideline"],
+      "faq": [
+        {
+          "q": "Can acid reflux cause chest pain?",
+          "a": "Yes. The esophagus runs behind the heart and shares nerve pathways with it, so reflux can cause chest pain that feels like a heart problem. Because the two cannot be reliably told apart without tests, new or severe chest pain should be treated as an emergency first."
+        },
+        {
+          "q": "How do I know if chest pain is reflux or a heart attack?",
+          "a": "You cannot reliably tell on your own. Call 911 for chest pain that is new, crushing or pressure-like, spreads to the arm, jaw, neck or back, or comes with shortness of breath, sweating, lightheadedness or nausea. Burning after meals or when lying down leans toward reflux but does not rule out the heart."
+        }
+      ]
+    },
+    "why-reflux-makes-you-cough": {
+      "sources": ["niddk-adults", "medlineplus", "acg-guideline"],
+      "faq": [
+        {
+          "q": "Can acid reflux cause a cough without heartburn?",
+          "a": "Yes. Many people with a reflux-related cough never feel heartburn. Reflux can reach the throat, or acid lower in the esophagus can trigger a cough through the vagus nerve that the esophagus and airways share."
+        },
+        {
+          "q": "When should I see a doctor about a cough?",
+          "a": "See a doctor if a cough lasts 8 weeks or more, or if you cough up blood, are short of breath or wheezing, have a fever, lose weight without trying, or have pain or trouble swallowing."
+        }
+      ]
+    },
+    "heartburn-on-empty-stomach": {
+      "sources": ["niddk-adults", "medlineplus", "acg-guideline"],
+      "faq": [
+        {
+          "q": "Why do I get heartburn when I have not eaten?",
+          "a": "Your stomach keeps making acid even when it is empty, and without food to buffer it, any acid that reaches the esophagus is at full strength. Long gaps followed by a large meal also stretch the stomach, which makes reflux more likely."
+        },
+        {
+          "q": "Can burning on an empty stomach be something other than reflux?",
+          "a": "Yes. Burning that eases when you eat and then returns can be gastritis or an ulcer. See a doctor if it wakes you at night or comes with black stools, vomiting or weight loss."
+        }
+      ]
+    },
+    "why-reflux-makes-you-burp": {
+      "sources": ["niddk-adults", "medlineplus"],
+      "faq": [
+        {
+          "q": "Why does acid reflux make you burp?",
+          "a": "To release air from the stomach, the valve at the top of the stomach has to relax briefly, and acid can come up with the air. A stretched stomach triggers these relaxations more often, which is why big meals bring both burping and reflux."
+        },
+        {
+          "q": "What is supragastric belching?",
+          "a": "It is a burp where air is drawn into the throat and pushed straight back out without reaching the stomach. It is often an unconscious habit, and slow diaphragmatic breathing is one of the main treatments."
+        }
+      ]
+    },
     "gerdbuddy-vs-mysymptoms": {
       "sources": [
         "appstore-mysymptoms",
