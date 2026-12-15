@@ -30,7 +30,7 @@ const post: BlogPost = {
 | Restaurant menus | Not described in the listing | Menu scanning with lower-risk suggestions |
 | Pattern finding | Charts, analytics and reports | Personal trigger associations with confidence scores |
 | During a flare | Not described in the listing | Guided breathing and comfort steps |
-| Extras | AI reflux assistant, recipes, community, recovery plans, sleep and stress tracking, medications and conditions, CSV export | Report you can bring to an appointment |
+| Extras | AI reflux assistant, recipes, community, recovery plans, sleep and stress tracking, medications and conditions, CSV export | AI reflux chat, reflux-friendly recipes, medication logging, report you can bring to an appointment |
 
 Sources: [NoBurn on the App Store](https://apps.apple.com/us/app/noburn-reflux-gerd-tracker/id6745908361) and [GERDBuddy on the App Store](https://apps.apple.com/us/app/gerdbuddy-acid-reflux-relief/id6756620910). "Not described in the listing" means we did not see it on NoBurn's App Store page. It does not mean the feature is missing from the app.
 
@@ -48,7 +48,7 @@ NoBurn has a much larger rating sample than GERDBuddy, and a high average. Its l
 
 ## What GERDBuddy does differently
 
-GERDBuddy is built around a few jobs. You can take a photo of a meal or a restaurant menu before you eat and get an estimate of its reflux risk, with the ingredients that might be a problem. Over time, your own meal and symptom logs show which foods tend to come before your symptoms, with a confidence score so a single bad night does not count as proof. When a flare starts, it has guided breathing and comfort steps. There are no daily streaks to keep up.
+GERDBuddy is built around a few jobs. You can take a photo of a meal or a restaurant menu before you eat and get an estimate of its reflux risk, with the ingredients that might be a problem. Over time, your own meal and symptom logs show which foods tend to come before your symptoms, with a confidence score so a single bad night does not count as proof. When a flare starts, it has guided breathing and comfort steps. It also has an AI chat for reflux questions, reflux-friendly recipes and medication logging. There are no daily streaks to keep up.
 
 **Pick GERDBuddy if** you eat out often, you want a simpler app focused on reflux, or you want support during a flare and not only a log.
 
