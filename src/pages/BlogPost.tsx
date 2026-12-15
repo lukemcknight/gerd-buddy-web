@@ -6,6 +6,8 @@ import { articleRemarkPlugins } from "@/lib/markdown";
 import { ArrowLeft, Calendar, User, Clock, ChevronRight } from "lucide-react";
 import { posts } from "@/content/blog";
 import faqData from "@/content/blog/faqs.json";
+import { articleAppCtas, splitBeforeHeading } from "@/content/blog/appCtas";
+import AppCta from "@/components/AppCta";
 import SEO from "@/components/SEO";
 import { SITE_URL, AUTHOR } from "@/config/site";
 
@@ -32,6 +34,24 @@ const getRelatedPosts = (currentSlug: string, currentTags?: string[]) => {
   return scored.slice(0, 3).map((s) => s.post);
 };
 
+const PROSE =
+  "prose prose-slate max-w-none prose-headings:font-display prose-headings:font-semibold prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-p:leading-relaxed prose-p:text-muted-foreground prose-li:text-muted-foreground prose-strong:text-foreground prose-a:text-primary prose-a:no-underline hover:prose-a:underline opacity-0 animate-slide-up stagger-2";
+
+const ArticleBody = ({ content }: { content: string }) => (
+  <div className={PROSE}>
+    <ReactMarkdown
+      remarkPlugins={articleRemarkPlugins}
+      components={{
+        table: ({ children }) => <div className="overflow-x-auto"><table>{children}</table></div>,
+        h2: ({ children, ...props }) => <h2 {...props}>{children}</h2>,
+        h3: ({ children, ...props }) => <h3 {...props}>{children}</h3>,
+      }}
+    >
+      {content}
+    </ReactMarkdown>
+  </div>
+);
+
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
   const post = posts.find((p) => p.slug === slug);
@@ -52,6 +72,8 @@ const BlogPost = () => {
   }
 
   const relatedPosts = getRelatedPosts(post.slug, post.tags);
+  const appCta = articleAppCtas[post.slug];
+  const [intro, rest] = splitBeforeHeading(post.content, appCta?.beforeHeading);
 
   // AEO data for this post: extractable Q&As and the primary sources behind it.
   // Both live in content/blog/faqs.json so scripts/prerender.js emits the same thing.
@@ -242,18 +264,13 @@ const BlogPost = () => {
             </div>
           </header>
 
-          <div className="prose prose-slate max-w-none prose-headings:font-display prose-headings:font-semibold prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-p:leading-relaxed prose-p:text-muted-foreground prose-li:text-muted-foreground prose-strong:text-foreground prose-a:text-primary prose-a:no-underline hover:prose-a:underline opacity-0 animate-slide-up stagger-2">
-            <ReactMarkdown
-              remarkPlugins={articleRemarkPlugins}
-              components={{
-                table: ({ children }) => <div className="overflow-x-auto"><table>{children}</table></div>,
-                h2: ({ children, ...props }) => <h2 {...props}>{children}</h2>,
-                h3: ({ children, ...props }) => <h3 {...props}>{children}</h3>,
-              }}
-            >
-              {post.content}
-            </ReactMarkdown>
-          </div>
+          <ArticleBody content={intro} />
+          {rest && appCta && (
+            <>
+              <AppCta title={appCta.title} body={appCta.body} placement="article_mid" />
+              <ArticleBody content={rest} />
+            </>
+          )}
 
           {/* Common questions. Visible on the page and mirrored into FAQPage JSON-LD:
               answer engines will not quote an answer that is only in the markup. */}
@@ -305,6 +322,17 @@ const BlogPost = () => {
           )}
 
           {/* CTA Section */}
+          {appCta ? (
+            <div className="space-y-4">
+              <AppCta title={appCta.title} body={appCta.body} placement="article_end" />
+              <p className="text-center text-sm text-muted-foreground">
+                Have thoughts on this topic?{" "}
+                <Link to="/forum" className="text-primary hover:underline">
+                  Discuss it in the forum
+                </Link>
+              </p>
+            </div>
+          ) : (
           <section className="card-elevated p-6 sm:p-8 space-y-4 text-center opacity-0 animate-slide-up stagger-3">
             <h2 className="text-2xl font-display font-semibold">
               Join the Conversation
@@ -332,6 +360,7 @@ const BlogPost = () => {
               </p>
             </div>
           </section>
+          )}
         </div>
 
         {/* Related Articles */}

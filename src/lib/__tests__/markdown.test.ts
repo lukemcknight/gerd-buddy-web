@@ -11,7 +11,7 @@ for (const slug of ['best-gerd-tracking-apps', 'gerdbuddy-vs-mysymptoms']) {
     const post = posts.find(p => p.slug === slug)!;
     const html = renderToStaticMarkup(createElement(ReactMarkdown, { remarkPlugins: articleRemarkPlugins, children: post.content }));
     assert.match(html, /<table>/);
-    assert.match(html, /<td>[^<]*\$14\.99/);
+    assert.match(html, /<td>[^<]*\$34\.99/);
     assert.match(html, /<th>/);
   });
 }

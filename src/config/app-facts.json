@@ -1,10 +1,10 @@
 {
   "_comment": "Single source of truth for machine-readable product facts. Consumed by src/pages/Index.tsx, scripts/prerender.js, and scripts/generate-llms.js so the SoftwareApplication schema, the page copy, and llms.txt can never disagree. AI assistants read these fields verbatim when asked what GERDBuddy is, what it costs, and how it is rated, so EVERY value here must be verifiable against a primary source. Never hand-edit a rating or price to something you have not just checked.",
   "_verification": {
-    "verifiedOn": "2026-09-30",
+    "verifiedOn": "2026-12-14",
     "howToReverify": [
       "name / rating / version / minimum OS: curl -s 'https://itunes.apple.com/lookup?id=6756620910&country=us'",
-      "price / trial: ops/runbooks/trial-toggle.md (App Store Connect product table), cross-checked against RevenueCat (annual + monthly carry a P3D trial)",
+      "price / trial: ops/runbooks/trial-toggle.md (App Store Connect product table), cross-checked against RevenueCat (yearly_3499 carries a P3D trial)",
       "featureList: must match the shipped App Store description in ops/store-listing/"
     ]
   },
@@ -30,17 +30,16 @@
     "source": "US iTunes Lookup API screenshotUrls, checked 2026-09-30"
   },
   "rating": {
-    "value": 4.43,
-    "count": 30,
-    "source": "US iTunes Lookup API, checked 2026-09-30"
+    "value": 4.42,
+    "count": 33,
+    "source": "US iTunes Lookup API, checked 2026-12-14"
   },
   "pricing": {
     "downloadPrice": "Free",
-    "monthlyUsd": 14.99,
-    "annualUsd": 59.99,
+    "annualUsd": 34.99,
     "freeTrialDays": 3,
-    "summary": "Free to download. GERDBuddy Pro is $14.99 per month or $59.99 per year after a 3-day free trial. Cancel anytime.",
-    "source": "US prices verified against the live App Store description and confirmed by the owner on 2026-09-30: https://apps.apple.com/us/app/gerdbuddy-acid-reflux-relief/id6756620910. The owner confirmed the 3-day trial."
+    "summary": "Free to download. GERDBuddy Pro is $34.99 per year after a 3-day free trial. Cancel anytime.",
+    "source": "Yearly-only plan since app 5.5.0 (App Store Connect product yearly_3499, RevenueCat offering gerd-buddy-yearly), checked 2026-12-14. New subscribers have no monthly plan."
   },
   "featureList": [
     "Meal photos with estimated reflux risk and possible trigger ingredients",

@@ -7,7 +7,7 @@
     },
     {
       "q": "Is GERDBuddy free?",
-      "a": "GERDBuddy is free to download, with a {{pricing.freeTrialDays}}-day trial for eligible subscribers. Continued access requires a subscription: ${{pricing.monthlyUsd}} per month or ${{pricing.annualUsd}} per year. Manage or cancel it in your Apple account."
+      "a": "GERDBuddy is free to download, with a {{pricing.freeTrialDays}}-day trial for eligible subscribers. Continued access requires a subscription: ${{pricing.annualUsd}} per year. Manage or cancel it in your Apple account."
     },
     {
       "q": "What devices does GERDBuddy work on?",

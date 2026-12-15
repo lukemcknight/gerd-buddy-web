@@ -6,12 +6,12 @@ const post: BlogPost = {
   description:
     "A straight comparison of the main acid reflux and GERD tracking apps: mySymptoms, NoBurn, Cara Care, and GERDBuddy, with verified ratings, prices, and who each one actually fits.",
   date: "2026-08-11",
-  dateModified: "2026-09-30",
+  dateModified: "2026-12-14",
   author: "GERDBuddy Team",
   category: "Lifestyle & Management",
   tags: ["GERD apps", "comparison", "food tracking", "symptom diary", "acid reflux apps"],
   content: `
-**Disclosure:** we make GERDBuddy. This is a comparison of public product listings, not a clinical evaluation or a hands-on test of every competitor. US App Store ratings, prices, and version dates were checked on **September 30, 2026**. Prices and availability can vary by platform, region, and offer.
+**Disclosure:** we make GERDBuddy. This is a comparison of public product listings, not a clinical evaluation or a hands-on test of every competitor. US App Store ratings, prices, and version dates were checked on **September 30, 2026**, and GERDBuddy's own details were updated on **December 14, 2026**. Prices and availability can vary by platform, region, and offer.
 
 **Which app fits?** Consider mySymptoms for a broad diary across digestive symptoms; NoBurn for a reflux-focused tracker with community features; Cara Care for its IBS and FODMAP focus; and GERDBuddy for food/menu scanning alongside reflux logs and guided flare support. None can prove that a food causes your symptoms or guarantee relief.
 
@@ -22,7 +22,7 @@ const post: BlogPost = {
 | mySymptoms | 4.6/5 from 4,045 ratings | Food and symptom diary, pattern analysis | $9.99/month, $39.99/6 months, or $59.99/year; iOS listing advertises a 7-day trial |
 | NoBurn | 4.7/5 from 259 ratings | Reflux tracking, scanning, community | Free download with paid Unlimited purchases; billing periods are unclear in the public listing |
 | Cara Care | 4.8/5 from 4,654 ratings | IBS and low-FODMAP tracking | Free download with in-app purchases; confirm current program availability |
-| GERDBuddy | 4.4/5 from 30 ratings | Reflux logs, meal/menu scans, flare support | $14.99/month or $59.99/year after a 3-day trial for eligible subscribers |
+| GERDBuddy | 4.4/5 from 33 ratings | Reflux logs, meal/menu scans, flare support | $34.99/year after a 3-day trial for eligible subscribers |
 
 Ratings measure user feedback, not medical effectiveness. GERDBuddy has substantially fewer ratings than the other apps here.
 

@@ -127,31 +127,13 @@ const softwareAppSchema = {
     worstRating: 1,
   },
   offers: {
-    "@type": "AggregateOffer",
+    "@type": "Offer",
+    name: "GERDBuddy Pro, annual",
+    price: APP.pricing.annualUsd,
     priceCurrency: "USD",
-    lowPrice: APP.pricing.monthlyUsd,
-    highPrice: APP.pricing.annualUsd,
-    offerCount: 2,
-    offers: [
-      {
-        "@type": "Offer",
-        name: "GERDBuddy Pro, monthly",
-        price: APP.pricing.monthlyUsd,
-        priceCurrency: "USD",
-        url: APP.url,
-        category: "subscription",
-        eligibleDuration: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
-      },
-      {
-        "@type": "Offer",
-        name: "GERDBuddy Pro, annual",
-        price: APP.pricing.annualUsd,
-        priceCurrency: "USD",
-        url: APP.url,
-        category: "subscription",
-        eligibleDuration: { "@type": "QuantitativeValue", value: 1, unitCode: "ANN" },
-      },
-    ],
+    url: APP.url,
+    category: "subscription",
+    eligibleDuration: { "@type": "QuantitativeValue", value: 1, unitCode: "ANN" },
   },
 };
 

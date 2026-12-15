@@ -6,12 +6,12 @@ const post: BlogPost = {
   description:
     "A direct comparison of GERDBuddy and mySymptoms for acid reflux: features, prices, platforms, and an honest verdict on which app fits which person. Written by the GERDBuddy team, bias disclosed.",
   date: "2026-08-11",
-  dateModified: "2026-09-30",
+  dateModified: "2026-12-14",
   author: "GERDBuddy Team",
   category: "Lifestyle & Management",
   tags: ["GERDBuddy", "mySymptoms", "comparison", "acid reflux apps", "food diary"],
   content: `
-**Disclosure:** we make GERDBuddy. This comparison uses public listings and our own product knowledge, not a clinical trial or a hands-on benchmark of mySymptoms. US prices, ratings, and platform details were checked on **September 30, 2026**.
+**Disclosure:** we make GERDBuddy. This comparison uses public listings and our own product knowledge, not a clinical trial or a hands-on benchmark of mySymptoms. US prices, ratings, and platform details were checked on **September 30, 2026**, and GERDBuddy's own details were updated on **December 14, 2026**.
 
 **Choose mySymptoms if you want a broad food and symptom diary, especially on Android. Consider GERDBuddy if reflux is your main focus and you want meal/menu scans and guided flare support alongside your logs.** Neither app diagnoses a condition or guarantees that a food is safe.
 
@@ -19,15 +19,15 @@ const post: BlogPost = {
 
 | | mySymptoms | GERDBuddy |
 |---|---|---|
-| US iOS monthly price | $9.99 | $14.99 |
-| US iOS annual price | $59.99 | $59.99 |
+| US iOS monthly price | $9.99 | No monthly plan |
+| US iOS annual price | $59.99 | $34.99 |
 | Other listed plan | $39.99 for 6 months | No additional plan in this comparison |
 | Trial | 7 days advertised on the iOS listing | 3 days for eligible subscribers |
 | Ongoing free access | Android listing advertises free logging; iOS listing describes subscription access | Subscription required after the trial |
 | Devices | iPhone, iPad, compatible Apple Silicon Macs, and Android | iPhone and iPad |
-| US App Store rating | 4.6/5 from 4,045 ratings | 4.4/5 from 30 ratings |
+| US App Store rating | 4.6/5 from 4,045 ratings | 4.4/5 from 33 ratings |
 
-The annual prices are equal; mySymptoms has the lower monthly price. Free download does not necessarily mean free ongoing use. Check eligibility, renewal terms, and local pricing on your device. Sources: [mySymptoms on the App Store](https://apps.apple.com/us/app/mysymptoms-food-diary/id405231632), [mySymptoms on Google Play](https://play.google.com/store/apps/details?id=com.sglabs.mysymptoms), and [GERDBuddy on the App Store](https://apps.apple.com/us/app/gerdbuddy-acid-reflux-relief/id6756620910).
+GERDBuddy costs less per year. mySymptoms offers a monthly plan, which costs less up front if you only need an app for a month or two; GERDBuddy is yearly only. Free download does not necessarily mean free ongoing use. Check eligibility, renewal terms, and local pricing on your device. Sources: [mySymptoms on the App Store](https://apps.apple.com/us/app/mysymptoms-food-diary/id405231632), [mySymptoms on Google Play](https://play.google.com/store/apps/details?id=com.sglabs.mysymptoms), and [GERDBuddy on the App Store](https://apps.apple.com/us/app/gerdbuddy-acid-reflux-relief/id6756620910).
 
 ## Compare the workflow
 

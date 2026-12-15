@@ -20,7 +20,7 @@ declare global {
 }
 
 const publicPaths = new Set(['/', '/blog', '/privacy', '/terms', ...posts.map(post => `/blog/${post.slug}`)]);
-const placements = new Set(['header', 'footer', 'article', 'content']);
+const placements = new Set(['header', 'footer', 'article', 'article_mid', 'article_end', 'content']);
 
 // Count outbound intent, not installs. Never include clicked text, forum ids,
 // query strings, or form values in the event. Navigation never waits on analytics.
@@ -53,7 +53,7 @@ export function installAppStoreClickTracking(): () => void {
     if (event.defaultPrevented || (event.type === 'auxclick' ? event.button !== 1 : event.button !== 0)) return;
     const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
     if (!(link instanceof HTMLAnchorElement)) return;
-    const placement = link.closest('header, nav') ? 'header' : link.closest('footer') ? 'footer' : link.closest('article') ? 'article' : 'content';
+    const placement = link.closest<HTMLElement>('[data-placement]')?.dataset.placement ?? (link.closest('header, nav') ? 'header' : link.closest('footer') ? 'footer' : link.closest('article') ? 'article' : 'content');
     captureAppStoreClick({
       href: link.href,
       hostname: window.location.hostname,
