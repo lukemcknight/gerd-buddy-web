@@ -40,6 +40,8 @@ The [NoBurn listing](https://apps.apple.com/us/app/noburn-reflux-gerd-tracker/id
 
 **Consider it if** you want a reflux-focused app with community participation. Its listed Unlimited purchases range from $3.99 to $39.99, but the public labels do not identify the billing interval. Check the plan, renewal price, and included features inside the app; a free download alone does not establish free ongoing access.
 
+For a closer look, see [GERDBuddy vs NoBurn](/blog/gerdbuddy-vs-noburn).
+
 ## Cara Care: IBS and FODMAP focus
 
 [Cara Care's US listing](https://apps.apple.com/us/app/cara-care-ibs-fodmap-tracker/id1133687886) emphasizes IBS, food and bowel-symptom tracking, and low-FODMAP programs. It also mentions reflux among the symptoms it can help record.

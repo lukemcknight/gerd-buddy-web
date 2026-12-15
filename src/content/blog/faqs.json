@@ -135,6 +135,30 @@
         }
       ]
     },
+    "gerdbuddy-vs-noburn": {
+      "sources": [
+        "appstore-noburn",
+        "appstore-gerdbuddy"
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between NoBurn and GERDBuddy?",
+          "a": "NoBurn's App Store listing describes a broad reflux app with food and barcode scanning, an AI assistant, recipes, a community, recovery plans and CSV export. GERDBuddy focuses on meal and restaurant-menu scans, personal trigger patterns from your logs, and guided breathing during a flare. Neither diagnoses a condition or guarantees that a food is safe."
+        },
+        {
+          "q": "How much does NoBurn cost?",
+          "a": "NoBurn is free to download. As of December 15, 2026, its US App Store listing shows \"Unlimited\" in-app purchases at $3.99, $8.99 and $39.99, but does not say how often each one bills. The listing says food scanning, symptom tracking and most other features require a subscription."
+        },
+        {
+          "q": "Which is cheaper, GERDBuddy or NoBurn?",
+          "a": "GERDBuddy has one plan: $34.99 per year after a 3-day trial for eligible subscribers, as of December 15, 2026. NoBurn's highest listed purchase is $39.99, but its listing does not state the billing period, so check the plan screen inside NoBurn before comparing."
+        },
+        {
+          "q": "Is NoBurn good for acid reflux?",
+          "a": "NoBurn is built for reflux and GERD tracking and has a 4.8 out of 5 average from 324 US App Store ratings as of December 15, 2026. Ratings reflect user satisfaction, not medical effectiveness. Whether it fits depends on which features you will actually use."
+        }
+      ]
+    },
     "gerdbuddy-vs-mysymptoms": {
       "sources": [
         "appstore-mysymptoms",

@@ -31,6 +31,11 @@ export const articleAppCtas: Record<string, ArticleAppCta> = {
     title: "Try ours on a real meal",
     body: "GERDBuddy is the app we make. Take a photo of your next meal or a restaurant menu and see if the estimate is useful to you.",
   },
+  "gerdbuddy-vs-noburn": {
+    beforeHeading: "What GERDBuddy does differently",
+    title: "Try ours on a real meal",
+    body: "GERDBuddy is the app we make. Take a photo of your next meal or a restaurant menu and see if the estimate is useful to you.",
+  },
   "gerd-and-anxiety": {
     beforeHeading: "How GERD Worsens Anxiety",
     title: "Keep track without guessing",
