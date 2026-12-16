@@ -6,7 +6,7 @@ import ReactMarkdown from 'react-markdown';
 import { articleRemarkPlugins } from '../markdown.ts';
 import { posts } from '../../content/blog/index.ts';
 
-for (const slug of ['best-gerd-tracking-apps', 'gerdbuddy-vs-mysymptoms', 'gerdbuddy-vs-noburn']) {
+for (const slug of ['best-gerd-tracking-apps', 'gerdbuddy-vs-mysymptoms', 'gerdbuddy-vs-noburn', 'gerdbuddy-vs-acid-reflux-diet-helper', 'gerdbuddy-vs-refluxora', 'gerdbuddy-vs-flora']) {
   test(`comparison pricing renders as a semantic table: ${slug}`, () => {
     const post = posts.find(p => p.slug === slug)!;
     const html = renderToStaticMarkup(createElement(ReactMarkdown, { remarkPlugins: articleRemarkPlugins, children: post.content }));

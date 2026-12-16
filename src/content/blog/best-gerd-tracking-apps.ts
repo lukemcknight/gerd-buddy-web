@@ -22,7 +22,7 @@ const post: BlogPost = {
 | mySymptoms | 4.6/5 from 4,045 ratings | Food and symptom diary, pattern analysis | $9.99/month, $39.99/6 months, or $59.99/year; iOS listing advertises a 7-day trial |
 | NoBurn | 4.8/5 from 324 ratings (checked December 15, 2026) | Reflux tracking, scanning, community | Free download with paid Unlimited purchases; billing periods are unclear in the public listing |
 | Cara Care | 4.8/5 from 4,654 ratings | IBS and low-FODMAP tracking | Free download with in-app purchases; confirm current program availability |
-| GERDBuddy | 4.4/5 from 33 ratings | Reflux logs, meal/menu scans, flare support | $34.99/year after a 3-day trial for eligible subscribers |
+| GERDBuddy | 4.4/5 from 34 ratings | Reflux logs, meal/menu scans, flare support | $34.99/year after a 3-day trial for eligible subscribers |
 
 Ratings measure user feedback, not medical effectiveness. GERDBuddy has substantially fewer ratings than the other apps here.
 
@@ -54,7 +54,7 @@ For a closer look, see [GERDBuddy vs NoBurn](/blog/gerdbuddy-vs-noburn).
 
 **Consider it if** reflux is your main concern and you want to review meals or menus alongside your own history. Scan results are estimates, and associations in your logs are not a diagnosis. Continued access requires a subscription after the trial; there is no ongoing free logging plan for new subscribers.
 
-For a closer comparison, see [GERDBuddy vs mySymptoms](/blog/gerdbuddy-vs-mysymptoms).
+For a closer comparison, see [GERDBuddy vs mySymptoms](/blog/gerdbuddy-vs-mysymptoms). We also compare it with [Acid Reflux Diet Helper](/blog/gerdbuddy-vs-acid-reflux-diet-helper), [Refluxora](/blog/gerdbuddy-vs-refluxora) and [FLORA](/blog/gerdbuddy-vs-flora).
 
 ## Choose around the job you need done
 

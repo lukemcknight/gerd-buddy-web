@@ -1,6 +1,5 @@
 {
   "_comment": "AEO/GEO data for blog posts. Keyed by post slug. Consumed by src/pages/BlogPost.tsx (React) and scripts/prerender.js (static build) so both emit identical FAQPage JSON-LD and visible Q&A. Every URL in `sources` was fetched and title-verified before being added: do not add a source you have not opened.",
-
   "sources": {
     "niddk-adults": {
       "title": "Acid Reflux (GER & GERD) in Adults",
@@ -66,12 +65,30 @@
       "url": "https://play.google.com/store/apps/details?id=com.sglabs.mysymptoms",
       "title": "mySymptoms — Google Play",
       "publisher": "Google Play listing, SkyGazer Labs Ltd"
+    },
+    "appstore-acid-reflux-diet-helper": {
+      "title": "Acid Reflux Diet Helper",
+      "publisher": "US App Store listing, Appstronaut Studios",
+      "url": "https://apps.apple.com/us/app/acid-reflux-diet-helper/id1230575459"
+    },
+    "appstore-refluxora": {
+      "title": "Refluxora - GERD & LPR Tracker",
+      "publisher": "US App Store listing, Valeriy Loveyko",
+      "url": "https://apps.apple.com/us/app/refluxora-gerd-lpr-tracker/id6772436586"
+    },
+    "appstore-flora": {
+      "title": "FLORA - Acid Reflux",
+      "publisher": "US App Store listing, FLORA Nutrition LLC",
+      "url": "https://apps.apple.com/us/app/flora-acid-reflux/id6762010364"
     }
   },
-
   "posts": {
     "why-acid-reflux-burns": {
-      "sources": ["niddk-adults", "medlineplus", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Why does acid reflux burn?",
@@ -84,7 +101,11 @@
       ]
     },
     "why-reflux-causes-chest-pain": {
-      "sources": ["niddk-adults", "medlineplus", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Can acid reflux cause chest pain?",
@@ -97,7 +118,11 @@
       ]
     },
     "why-reflux-makes-you-cough": {
-      "sources": ["niddk-adults", "medlineplus", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Can acid reflux cause a cough without heartburn?",
@@ -110,7 +135,11 @@
       ]
     },
     "heartburn-on-empty-stomach": {
-      "sources": ["niddk-adults", "medlineplus", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Why do I get heartburn when I have not eaten?",
@@ -123,7 +152,10 @@
       ]
     },
     "why-reflux-makes-you-burp": {
-      "sources": ["niddk-adults", "medlineplus"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus"
+      ],
       "faq": [
         {
           "q": "Why does acid reflux make you burp?",
@@ -155,7 +187,7 @@
         },
         {
           "q": "Is NoBurn good for acid reflux?",
-          "a": "NoBurn is built for reflux and GERD tracking and has a 4.8 out of 5 average from 324 US App Store ratings as of December 15, 2026. Ratings reflect user satisfaction, not medical effectiveness. Whether it fits depends on which features you will actually use."
+          "a": "NoBurn is built for reflux and GERD tracking and has a 4.7 out of 5 average from 326 US App Store ratings as of December 16, 2026. Ratings reflect user satisfaction, not medical effectiveness. Whether it fits depends on which features you will actually use."
         }
       ]
     },
@@ -212,7 +244,12 @@
       ]
     },
     "do-gerd-food-tracking-apps-work": {
-      "sources": ["acg-guideline", "ness-jensen-2016", "niddk-diet", "niddk-adults"],
+      "sources": [
+        "acg-guideline",
+        "ness-jensen-2016",
+        "niddk-diet",
+        "niddk-adults"
+      ],
       "faq": [
         {
           "q": "Do GERD food tracking apps actually work?",
@@ -233,7 +270,11 @@
       ]
     },
     "acid-reflux-pregnancy": {
-      "sources": ["acog", "niddk-adults", "nhs"],
+      "sources": [
+        "acog",
+        "niddk-adults",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "Is acid reflux normal during pregnancy?",
@@ -257,9 +298,11 @@
         }
       ]
     },
-
     "eating-habits-for-gerd": {
-      "sources": ["niddk-adults", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "Does eating too fast cause acid reflux?",
@@ -283,9 +326,11 @@
         }
       ]
     },
-
     "exercise-and-gerd": {
-      "sources": ["niddk-adults", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Can exercise make acid reflux worse?",
@@ -305,9 +350,11 @@
         }
       ]
     },
-
     "foods-that-help-acid-reflux": {
-      "sources": ["niddk-adults", "medlineplus"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus"
+      ],
       "faq": [
         {
           "q": "What foods help acid reflux?",
@@ -327,9 +374,11 @@
         }
       ]
     },
-
     "gerd-and-alcohol": {
-      "sources": ["niddk-adults", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "Why does alcohol cause acid reflux?",
@@ -349,9 +398,11 @@
         }
       ]
     },
-
     "gerd-and-anxiety": {
-      "sources": ["niddk-adults", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Can anxiety cause acid reflux?",
@@ -371,9 +422,11 @@
         }
       ]
     },
-
     "gerd-and-asthma": {
-      "sources": ["acg-guideline", "niddk-adults"],
+      "sources": [
+        "acg-guideline",
+        "niddk-adults"
+      ],
       "faq": [
         {
           "q": "Can acid reflux cause breathing problems?",
@@ -393,9 +446,11 @@
         }
       ]
     },
-
     "gerd-and-coffee": {
-      "sources": ["niddk-adults", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "Can you drink coffee with acid reflux?",
@@ -415,9 +470,11 @@
         }
       ]
     },
-
     "gerd-and-sleep-apnea": {
-      "sources": ["niddk-adults", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Are GERD and sleep apnea related?",
@@ -433,9 +490,11 @@
         }
       ]
     },
-
     "gerd-and-weight-loss": {
-      "sources": ["niddk-adults", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Does losing weight help acid reflux?",
@@ -455,9 +514,12 @@
         }
       ]
     },
-
     "gerd-diet-guide": {
-      "sources": ["niddk-adults", "medlineplus", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "What should I eat on a GERD diet?",
@@ -477,9 +539,11 @@
         }
       ]
     },
-
     "gerd-flare-up": {
-      "sources": ["niddk-adults", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "What should I do during a GERD flare-up?",
@@ -503,9 +567,11 @@
         }
       ]
     },
-
     "gerd-friendly-meals": {
-      "sources": ["niddk-adults", "medlineplus"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus"
+      ],
       "faq": [
         {
           "q": "What are some easy GERD-friendly meals?",
@@ -521,9 +587,11 @@
         }
       ]
     },
-
     "gerd-in-children": {
-      "sources": ["niddk-children", "medlineplus"],
+      "sources": [
+        "niddk-children",
+        "medlineplus"
+      ],
       "faq": [
         {
           "q": "Is my baby's spitting up normal or is it GERD?",
@@ -543,9 +611,12 @@
         }
       ]
     },
-
     "gerd-medications-explained": {
-      "sources": ["acg-guideline", "medlineplus", "niddk-adults"],
+      "sources": [
+        "acg-guideline",
+        "medlineplus",
+        "niddk-adults"
+      ],
       "faq": [
         {
           "q": "What is the difference between antacids, H2 blockers, and PPIs?",
@@ -565,9 +636,12 @@
         }
       ]
     },
-
     "gerd-trigger-foods": {
-      "sources": ["niddk-adults", "medlineplus", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "How do I find my personal GERD trigger foods?",
@@ -587,9 +661,12 @@
         }
       ]
     },
-
     "gerd-vs-heartburn": {
-      "sources": ["niddk-adults", "medlineplus", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "medlineplus",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "What is the difference between GERD and heartburn?",
@@ -609,9 +686,11 @@
         }
       ]
     },
-
     "hiatal-hernia-and-gerd": {
-      "sources": ["niddk-adults", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Can a hiatal hernia cause GERD?",
@@ -631,9 +710,12 @@
         }
       ]
     },
-
     "natural-remedies-acid-reflux": {
-      "sources": ["niddk-adults", "nhs", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "nhs",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "What natural remedies actually work for acid reflux?",
@@ -653,9 +735,12 @@
         }
       ]
     },
-
     "nighttime-gerd-tips": {
-      "sources": ["niddk-adults", "acg-guideline", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "acg-guideline",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "How do I stop acid reflux at night?",
@@ -675,9 +760,11 @@
         }
       ]
     },
-
     "stress-and-gerd": {
-      "sources": ["niddk-adults", "acg-guideline"],
+      "sources": [
+        "niddk-adults",
+        "acg-guideline"
+      ],
       "faq": [
         {
           "q": "Can stress cause acid reflux?",
@@ -693,9 +780,11 @@
         }
       ]
     },
-
     "traveling-with-gerd": {
-      "sources": ["niddk-adults", "nhs"],
+      "sources": [
+        "niddk-adults",
+        "nhs"
+      ],
       "faq": [
         {
           "q": "How do I manage acid reflux while traveling?",
@@ -715,9 +804,11 @@
         }
       ]
     },
-
     "understanding-lpr": {
-      "sources": ["acg-guideline", "niddk-adults"],
+      "sources": [
+        "acg-guideline",
+        "niddk-adults"
+      ],
       "faq": [
         {
           "q": "What is LPR or silent reflux?",
@@ -737,9 +828,12 @@
         }
       ]
     },
-
     "when-to-see-doctor-acid-reflux": {
-      "sources": ["nhs", "acg-guideline", "niddk-adults"],
+      "sources": [
+        "nhs",
+        "acg-guideline",
+        "niddk-adults"
+      ],
       "faq": [
         {
           "q": "When should I see a doctor about acid reflux?",
@@ -756,6 +850,67 @@
         {
           "q": "What should I bring to a GERD appointment?",
           "a": "Bring your symptom data: what you have been eating and which foods seem to trigger symptoms, when symptoms occur relative to meals and body position, how severe they are on a simple scale, and what you have already tried and whether it helped."
+        }
+      ]
+    },
+    "gerdbuddy-vs-acid-reflux-diet-helper": {
+      "sources": [
+        "appstore-acid-reflux-diet-helper",
+        "appstore-gerdbuddy",
+        "niddk-diet"
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between Acid Reflux Diet Helper and GERDBuddy?",
+          "a": "Acid Reflux Diet Helper is a free reference list that rates foods as good, bad or neutral for acid reflux in general. GERDBuddy scans your own meals and restaurant menus for estimated reflux risk and shows which foods tend to come before your symptoms in your logs. Neither app can tell you a food is safe."
+        },
+        {
+          "q": "Is Acid Reflux Diet Helper free?",
+          "a": "Yes. As of December 16, 2026, its US App Store listing shows it as free with no in-app purchases. GERDBuddy is free to download and costs $34.99 per year after a 3-day trial for eligible subscribers."
+        },
+        {
+          "q": "Is a good and bad food list enough for acid reflux?",
+          "a": "It is a useful start. Triggers differ from person to person, and the NIDDK suggests noticing which foods bring on your own symptoms. A tracker helps with that second step. Talk to your doctor before cutting out whole food groups."
+        }
+      ]
+    },
+    "gerdbuddy-vs-refluxora": {
+      "sources": [
+        "appstore-refluxora",
+        "appstore-gerdbuddy"
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between Refluxora and GERDBuddy?",
+          "a": "Refluxora's listing describes meal photos, explanations of lab result photos, throat and voice symptom scores for LPR, an AI assistant on your saved records, and 20 languages without an account. GERDBuddy focuses on meal and restaurant-menu scans, personal trigger patterns from your logs, and guided breathing during a flare."
+        },
+        {
+          "q": "How much does Refluxora cost?",
+          "a": "As of December 16, 2026, Refluxora's US App Store listing shows $7.99 per week, with a 7-day free trial for eligible subscribers, or $39.99 per year with no trial. GERDBuddy is $34.99 per year after a 3-day trial for eligible subscribers."
+        },
+        {
+          "q": "Which app is better for LPR, Refluxora or GERDBuddy?",
+          "a": "Refluxora tracks throat and voice symptom scores specifically, which suits people whose reflux shows up mainly in the throat. GERDBuddy logs symptoms with severity and focuses on finding food triggers. Neither diagnoses LPR."
+        }
+      ]
+    },
+    "gerdbuddy-vs-flora": {
+      "sources": [
+        "appstore-flora",
+        "appstore-gerdbuddy"
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between FLORA and GERDBuddy?",
+          "a": "FLORA's listing describes a guided program by a registered dietitian, with lessons, recipes and meal plans, a breathing, yoga and meditation program, an AI chat and a community. GERDBuddy scans meals and restaurant menus for estimated reflux risk, shows which foods tend to come before your symptoms, and has guided breathing during a flare."
+        },
+        {
+          "q": "How much does FLORA cost?",
+          "a": "As of December 16, 2026, FLORA's US App Store listing mentions a 7-day free trial but lists no in-app purchases or prices. Check the price inside the app or on FLORA's website before the trial ends. GERDBuddy is $34.99 per year after a 3-day trial for eligible subscribers."
+        },
+        {
+          "q": "Who made the FLORA app?",
+          "a": "Its App Store listing says FLORA was created by Molly Pelletier, MS, RD, a registered dietitian, and is published by FLORA Nutrition LLC."
         }
       ]
     }

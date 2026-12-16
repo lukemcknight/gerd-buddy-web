@@ -6,7 +6,7 @@ const post: BlogPost = {
   description:
     "NoBurn vs GERDBuddy for acid reflux: features, prices, ratings, and which app fits which person. Written by the GERDBuddy team, with our bias disclosed.",
   date: "2026-12-15",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-16",
   author: "GERDBuddy Team",
   category: "Lifestyle & Management",
   tags: ["GERDBuddy", "NoBurn", "comparison", "acid reflux apps", "GERD tracker"],
@@ -20,7 +20,7 @@ const post: BlogPost = {
 | | NoBurn | GERDBuddy |
 |---|---|---|
 | Developer | Ascendant Life, LLC | Luke McKnight |
-| US App Store rating | 4.8/5 from 324 ratings | 4.4/5 from 33 ratings |
+| US App Store rating | 4.7/5 from 326 ratings | 4.4/5 from 34 ratings |
 | Download | Free | Free |
 | Paid access | "Unlimited" purchases listed at $3.99, $8.99 and $39.99; the listing does not say how often each one bills | $34.99 per year, with no monthly plan |
 | Trial | Free trial mentioned in the listing; length not stated | 3 days for eligible subscribers |
@@ -61,7 +61,7 @@ GERDBuddy is built around a few jobs. You can take a photo of a meal or a restau
 
 Ratings show how users feel about an app. They do not measure whether it is accurate or whether it helps symptoms. A pattern in your logs is a reason to ask better questions, not a reason to cut out whole food groups on your own.
 
-For more options, see our [comparison of GERD tracking apps](/blog/best-gerd-tracking-apps) and [GERDBuddy vs mySymptoms](/blog/gerdbuddy-vs-mysymptoms). For what food logs can and cannot tell you, read [do GERD food tracking apps work?](/blog/do-gerd-food-tracking-apps-work)
+For more options, see our [comparison of GERD tracking apps](/blog/best-gerd-tracking-apps) and [GERDBuddy vs mySymptoms](/blog/gerdbuddy-vs-mysymptoms). We also compare GERDBuddy with [Acid Reflux Diet Helper](/blog/gerdbuddy-vs-acid-reflux-diet-helper), [Refluxora](/blog/gerdbuddy-vs-refluxora) and [FLORA](/blog/gerdbuddy-vs-flora). For what food logs can and cannot tell you, read [do GERD food tracking apps work?](/blog/do-gerd-food-tracking-apps-work)
   `.trim(),
 };
 
