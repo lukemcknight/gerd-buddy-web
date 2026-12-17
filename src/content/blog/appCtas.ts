@@ -46,6 +46,16 @@ export const articleAppCtas: Record<string, ArticleAppCta> = {
     title: "Try ours on a real meal",
     body: "GERDBuddy is the app we make. Take a photo of your next meal or a restaurant menu and see if the estimate is useful to you.",
   },
+  "is-tomato-bad-for-acid-reflux": {
+    beforeHeading: "If tomatoes are a trigger for you",
+    title: "Spot tomato in a dish before you order",
+    body: "Take a photo of a meal or a restaurant menu. GERDBuddy estimates its reflux risk and flags likely trigger ingredients, like tomato.",
+  },
+  "is-spicy-food-bad-for-acid-reflux": {
+    beforeHeading: "If spice bothers you",
+    title: "Find out which dishes set you off",
+    body: "Log meals and symptoms in GERDBuddy, and see which foods tend to come before your heartburn. You can also scan a menu before you order.",
+  },
   "gerdbuddy-vs-noburn": {
     beforeHeading: "What GERDBuddy does differently",
     title: "Try ours on a real meal",

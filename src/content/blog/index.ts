@@ -35,6 +35,12 @@ import gerdbuddyVsNoburn from "./gerdbuddy-vs-noburn";
 import gerdbuddyVsAcidRefluxDietHelper from "./gerdbuddy-vs-acid-reflux-diet-helper";
 import gerdbuddyVsRefluxora from "./gerdbuddy-vs-refluxora";
 import gerdbuddyVsFlora from "./gerdbuddy-vs-flora";
+import gerdVsGastroparesis from "./gerd-vs-gastroparesis";
+import isTomatoBad from "./is-tomato-bad-for-acid-reflux";
+import isChocolateBad from "./is-chocolate-bad-for-acid-reflux";
+import isPeppermintBad from "./is-peppermint-bad-for-acid-reflux";
+import isSpicyFoodBad from "./is-spicy-food-bad-for-acid-reflux";
+import isCitrusBad from "./is-citrus-bad-for-acid-reflux";
 import whyAcidRefluxBurns from "./why-acid-reflux-burns";
 import whyRefluxCausesChestPain from "./why-reflux-causes-chest-pain";
 import whyRefluxMakesYouCough from "./why-reflux-makes-you-cough";
@@ -52,6 +58,12 @@ const posts: BlogPost[] = [
   gerdbuddyVsAcidRefluxDietHelper,
   gerdbuddyVsRefluxora,
   gerdbuddyVsFlora,
+  gerdVsGastroparesis,
+  isTomatoBad,
+  isChocolateBad,
+  isPeppermintBad,
+  isSpicyFoodBad,
+  isCitrusBad,
   bestGerdTrackingApps,
   doGerdFoodTrackingAppsWork,
   gerdTriggerFoods,

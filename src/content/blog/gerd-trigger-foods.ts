@@ -6,7 +6,7 @@ const post: BlogPost = {
   description:
     "Learn how to identify the specific foods that trigger your acid reflux symptoms. A practical guide to food journaling, elimination diets, and pattern tracking for GERD management.",
   date: "2026-02-19",
-  dateModified: "2026-07-25",
+  dateModified: "2026-12-16",
   author: "GERDBuddy Team",
   category: "Diet & Nutrition",
   tags: ["trigger foods", "food journal", "elimination diet", "GERD triggers", "symptom tracking"],
@@ -72,11 +72,11 @@ These lists are worth more than any blog post (including this one). They're base
 
 Everyone's different, but these categories are the ones most worth paying attention to while you're tracking:
 
-- **Acidic stuff** — citrus fruits, tomatoes, vinegar-based dressings
-- **Fatty and fried foods** — this is the big one for a lot of people
-- **Spicy foods** — chili peppers, hot sauces, heavy curry
-- **Drinks** — coffee, alcohol, anything carbonated
-- **Chocolate and mint** — both can relax that valve at the top of your stomach
+- **Acidic stuff:** [citrus fruits](/blog/is-citrus-bad-for-acid-reflux), [tomatoes](/blog/is-tomato-bad-for-acid-reflux), vinegar-based dressings
+- **Fatty and fried foods:** this is the big one for a lot of people
+- **Spicy foods:** chili peppers, hot sauces, heavy curry ([what the research says](/blog/is-spicy-food-bad-for-acid-reflux))
+- **Drinks:** [coffee](/blog/gerd-and-coffee), [alcohol](/blog/gerd-and-alcohol), anything carbonated
+- **[Chocolate](/blog/is-chocolate-bad-for-acid-reflux) and [mint](/blog/is-peppermint-bad-for-acid-reflux):** chocolate can relax the valve at the top of your stomach; the evidence on mint is more mixed
 - **Dairy** — milk, cheese, ice cream (hugely variable from person to person)
 - **Onions and garlic** — these sneak into everything and are easy to overlook
 

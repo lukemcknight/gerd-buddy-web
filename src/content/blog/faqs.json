@@ -80,6 +80,51 @@
       "title": "FLORA - Acid Reflux",
       "publisher": "US App Store listing, FLORA Nutrition LLC",
       "url": "https://apps.apple.com/us/app/flora-acid-reflux/id6762010364"
+    },
+    "pubmed-murphy-1988": {
+      "title": "Chocolate and heartburn: evidence of increased esophageal acid exposure after chocolate ingestion",
+      "publisher": "American Journal of Gastroenterology, via PubMed (PMID 3376917)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3376917/"
+    },
+    "pubmed-price-1978": {
+      "title": "Food sensitivity in reflux esophagitis",
+      "publisher": "Gastroenterology, via PubMed (PMID 27414)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27414/"
+    },
+    "pubmed-rodriguez-stanley-2000": {
+      "title": "The effects of capsaicin on reflux, gastric emptying and dyspepsia",
+      "publisher": "Alimentary Pharmacology & Therapeutics, via PubMed (PMID 10632656)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10632656/"
+    },
+    "pubmed-feldman-1995": {
+      "title": "Relationships between the acidity and osmolality of popular beverages and reported postprandial heartburn",
+      "publisher": "Gastroenterology, via PubMed (PMID 7806034)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7806034/"
+    },
+    "pubmed-bulat-1999": {
+      "title": "Lack of effect of spearmint on lower oesophageal sphincter function and acid reflux in healthy volunteers",
+      "publisher": "Alimentary Pharmacology & Therapeutics, via PubMed (PMID 10383511)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10383511/"
+    },
+    "niddk-gastroparesis": {
+      "title": "Symptoms & Causes of Gastroparesis",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/symptoms-causes"
+    },
+    "niddk-gastroparesis-diagnosis": {
+      "title": "Diagnosis of Gastroparesis",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/diagnosis"
+    },
+    "niddk-gastroparesis-diet": {
+      "title": "Eating, Diet, & Nutrition for Gastroparesis",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/eating-diet-nutrition"
+    },
+    "niddk-gerd-causes": {
+      "title": "Symptoms & Causes of GER & GERD",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
     }
   },
   "posts": {
@@ -911,6 +956,140 @@
         {
           "q": "Who made the FLORA app?",
           "a": "Its App Store listing says FLORA was created by Molly Pelletier, MS, RD, a registered dietitian, and is published by FLORA Nutrition LLC."
+        }
+      ]
+    },
+    "is-tomato-bad-for-acid-reflux": {
+      "sources": [
+        "niddk-diet",
+        "acg-guideline",
+        "pubmed-price-1978"
+      ],
+      "faq": [
+        {
+          "q": "Are tomatoes bad for acid reflux?",
+          "a": "Tomatoes are commonly linked to reflux symptoms, and the NIDDK lists them among acidic foods to watch. Not everyone with GERD reacts to them. Test them yourself by leaving them out for one to two weeks and then bringing them back."
+        },
+        {
+          "q": "Is tomato sauce worse than raw tomato for reflux?",
+          "a": "Often, yes. Sauce, paste and ketchup concentrate many tomatoes into one serving and usually add onion, garlic, spice or fat. Many people who react to sauce tolerate a few slices of raw tomato."
+        },
+        {
+          "q": "Why do tomatoes cause heartburn?",
+          "a": "Tomatoes are acidic, which can sting an irritated esophagus. A 1978 study also found that people sensitive to acid reacted to a tomato drink even after it was neutralized, so acidity is not the only reason."
+        }
+      ]
+    },
+    "is-chocolate-bad-for-acid-reflux": {
+      "sources": [
+        "niddk-diet",
+        "acg-guideline",
+        "pubmed-murphy-1988"
+      ],
+      "faq": [
+        {
+          "q": "Is chocolate bad for acid reflux?",
+          "a": "Chocolate is a common reflux trigger and is on the NIDDK list of foods linked to GERD symptoms. A small 1988 study found that chocolate after a meal increased acid in the esophagus in people with esophagitis. Not everyone reacts, so test it yourself."
+        },
+        {
+          "q": "Is dark chocolate better than milk chocolate for reflux?",
+          "a": "Dark chocolate usually has less fat and sugar but more cocoa, and cocoa contains caffeine and related compounds. Neither is reliably safe. If you want to test it, try a small amount of each on separate days, early in the day."
+        },
+        {
+          "q": "How long after eating chocolate can reflux start?",
+          "a": "In the 1988 study, the increase in acid exposure was seen in the first hour after eating chocolate. Symptoms can also come later, especially if you lie down soon after."
+        }
+      ]
+    },
+    "is-peppermint-bad-for-acid-reflux": {
+      "sources": [
+        "niddk-diet",
+        "acg-guideline",
+        "pubmed-bulat-1999"
+      ],
+      "faq": [
+        {
+          "q": "Is peppermint bad for acid reflux?",
+          "a": "Mint is on the NIDDK list of foods commonly linked to GERD symptoms, and some people with reflux find peppermint makes it worse. The research is limited: a 1999 controlled study of spearmint found no change in reflux valve pressure or reflux episodes, though high doses caused symptoms."
+        },
+        {
+          "q": "Does peppermint tea cause heartburn?",
+          "a": "It can for some people, especially in strong brews. If you suspect it, leave it out for one to two weeks, then try it again and see whether symptoms return. Ginger or chamomile tea are common alternatives."
+        },
+        {
+          "q": "Is spearmint better than peppermint for reflux?",
+          "a": "There is no good head-to-head evidence. The one controlled study we found tested spearmint and found no effect on the reflux valve. Peppermint has a stronger muscle-relaxing effect, so some people with reflux tolerate spearmint better."
+        }
+      ]
+    },
+    "is-spicy-food-bad-for-acid-reflux": {
+      "sources": [
+        "niddk-diet",
+        "acg-guideline",
+        "pubmed-rodriguez-stanley-2000"
+      ],
+      "faq": [
+        {
+          "q": "Is spicy food bad for acid reflux?",
+          "a": "Spicy food is on the NIDDK list of foods commonly linked to GERD symptoms. A small 2000 study found capsaicin did not increase acid reflux but made heartburn peak sooner, likely by making the esophagus more sensitive. Many people tolerate mild spice."
+        },
+        {
+          "q": "Does spicy food cause acid reflux or just heartburn?",
+          "a": "Research suggests chili mainly affects heartburn, not the amount of reflux. In the 2000 study, capsaicin did not change acid reflux or stomach emptying, but heartburn peaked at about 2 hours instead of about 4."
+        },
+        {
+          "q": "Can I eat spicy food with GERD?",
+          "a": "Many people can, at a milder level. Test the heat level separately from the dish, choose leaner meals, and eat spicy food at least 3 hours before lying down."
+        }
+      ]
+    },
+    "is-citrus-bad-for-acid-reflux": {
+      "sources": [
+        "niddk-diet",
+        "acg-guideline",
+        "pubmed-feldman-1995",
+        "pubmed-price-1978"
+      ],
+      "faq": [
+        {
+          "q": "Is citrus bad for acid reflux?",
+          "a": "Citrus fruits are on the NIDDK list of acidic foods commonly linked to GERD symptoms. Juice is the form most often blamed. A 1995 study of 394 people with heartburn found that citrus drinks with more acid were linked to more reported heartburn."
+        },
+        {
+          "q": "Is orange juice bad for GERD?",
+          "a": "Orange juice is a common trigger. It is acidic, several oranges go into one glass, and it is often drunk on an empty stomach. Many people tolerate a whole orange better than juice. Test it yourself."
+        },
+        {
+          "q": "Does lemon water help acid reflux?",
+          "a": "There is no good evidence that lemon water helps acid reflux, and it is an acidic drink that may trigger symptoms for some people. If you want to try it, test it like any other food and stop if symptoms get worse."
+        }
+      ]
+    },
+    "gerd-vs-gastroparesis": {
+      "sources": [
+        "niddk-gerd-causes",
+        "niddk-gastroparesis",
+        "niddk-gastroparesis-diagnosis",
+        "niddk-gastroparesis-diet",
+        "niddk-diet",
+        "acg-guideline"
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between GERD and gastroparesis?",
+          "a": "In GERD, the valve at the top of the stomach lets stomach contents come back up into the esophagus. In gastroparesis, the stomach empties too slowly even though nothing is blocking it. Both can cause heartburn, nausea and bloating."
+        },
+        {
+          "q": "Can gastroparesis cause heartburn?",
+          "a": "Yes. The NIDDK lists heartburn among gastroparesis symptoms, along with feeling full soon after starting a meal, feeling full long after eating, nausea, vomiting, bloating, belching and upper belly pain."
+        },
+        {
+          "q": "How is gastroparesis diagnosed?",
+          "a": "Doctors use a test that measures how fast the stomach empties, most often a gastric emptying scan that tracks a bland meal over about 4 hours, or a breath test. An endoscopy is often done to rule out a blockage."
+        },
+        {
+          "q": "Is the diet for gastroparesis the same as for GERD?",
+          "a": "Partly. Smaller, lower-fat meals help both. Fiber differs: GERD advice often encourages high-fiber foods, while gastroparesis diets are usually low in fiber, with soft, well-cooked foods and no fizzy drinks or alcohol."
         }
       ]
     }
