@@ -79,6 +79,15 @@ For reflux, see a doctor for chest pain, trouble or pain swallowing, vomiting th
 
 Whichever it turns out to be, notes on what you ate, when, and what happened afterward are useful to your doctor. Write down the timing: symptoms within minutes of eating, or hours later, is one of the most useful clues in telling these two apart.
 
+## Apps that can help
+
+A notebook works. If you would rather use your phone, two apps fit different sides of this:
+
+- **[Rox](https://www.talktorox.com)** is a companion app for chronic illness, on iPhone and Android. You tell it how you feel in your own words, by typing or talking, and it logs your symptoms, food and medicines from the conversation. It can also read sleep and heart rate data from an Apple Watch, Oura or Garmin, and it makes a report to take to your doctor. That suits gastroparesis well, because on a bad day, filling in a food log item by item is the first thing to go. The Rox team's [guide to apps for gastroparesis](https://www.talktorox.com/blogs/best-apps-for-gastroparesis) covers more options.
+- **GERDBuddy** is the app we make. It is built for reflux, not gastroparesis. You can photograph a meal or a restaurant menu for an estimated reflux risk, see which foods tend to come before your symptoms, set medication reminders, and export a report. It is most useful if reflux is a big part of your symptoms.
+
+*Disclosure: we make GERDBuddy, and the Rox team lists GERDBuddy in their gastroparesis guide. We described Rox from its App Store listing and its makers' description.*
+
 For more on reflux symptoms, read [GERD vs heartburn](/blog/gerd-vs-heartburn) and [when to see a doctor about acid reflux](/blog/when-to-see-doctor-acid-reflux). For logging tools, see our [comparison of GERD tracking apps](/blog/best-gerd-tracking-apps).
   `.trim(),
 };
