@@ -278,6 +278,25 @@ for (const page of ["privacy", "terms"]) {
   console.log(`  ✓ /${page}`);
 }
 
+// Account deletion page: real text in the static HTML so store reviewers and
+// crawlers that do not run JavaScript still see the instructions.
+writePage("/delete-account", buildPage({
+  title: "Delete your GERDBuddy account",
+  description: "How to delete your GERDBuddy account and data, from inside the app or by email, and what is deleted.",
+  path: "/delete-account",
+  content: `<h1>Delete your GERDBuddy account</h1>
+<h2>Option 1: delete it in the app</h2>
+<ol><li>Open GERDBuddy and sign in.</li><li>Go to Settings.</li><li>Tap "Delete GERDBuddy Account" and confirm.</li></ol>
+<h2>Option 2: ask us by email</h2>
+<p>Email <a href="mailto:gerdbuddy2@gmail.com">gerdbuddy2@gmail.com</a> from the address you signed up with and ask us to delete your account. We will confirm and delete it within 30 days.</p>
+<h2>What is deleted</h2>
+<ul><li>Your GERDBuddy account and sign-in (email and password).</li><li>Your cloud backup: symptom logs, meals, scans, notes and settings.</li><li>The data stored on your phone, when you delete from the app.</li></ul>
+<h2>What is kept</h2>
+<ul><li>Purchase and subscription records. Apple, Google and our subscription provider keep these for as long as billing and tax laws require.</li><li>Deleting your account does not cancel a subscription. Cancel it in the App Store or Google Play subscription settings.</li></ul>`,
+  jsonLd: null,
+}));
+console.log("  ✓ /delete-account");
+
 // Forum index
 const forumCategories = [
   { slug: "food-and-triggers", name: "Food & Triggers", description: "What to eat, what to avoid, recipes" },

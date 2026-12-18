@@ -26,6 +26,7 @@ const staticPages = [
   { path: "/forum/general-discussion", priority: "0.7", changefreq: "daily" },
   { path: "/privacy", priority: "0.3", changefreq: "yearly" },
   { path: "/terms", priority: "0.3", changefreq: "yearly" },
+  { path: "/delete-account", priority: "0.2", changefreq: "yearly" },
 ];
 
 // Use the same article records as the browser and every other publishing output.
