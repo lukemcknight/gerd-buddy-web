@@ -15,7 +15,7 @@ const Privacy = () => {
           <h1 className="text-3xl font-display font-bold">Privacy Policy</h1>
           <p className="text-muted-foreground">
             This policy explains what GERDBuddy stores locally, what leaves your device when you use connected features,
-            and the choices available to you. Effective October 11, 2026.
+            and the choices available to you. Effective December 29, 2026.
           </p>
         </header>
 
@@ -36,6 +36,12 @@ const Privacy = () => {
               or AI chat, the selected image, your prompt, and relevant context are sent through GERDBuddy's
               Vercel-hosted service to Google's Gemini API to produce the response. Vercel processes the request
               in transit; GERDBuddy does not store the image, prompt, health context, or response on that server.
+            </li>
+            <li>
+              <strong className="text-foreground">AI answer reports:</strong> if you report an AI answer in the app,
+              PostHog receives the text of that answer, the reason you picked, and a pseudonymous app identifier so we
+              can review it. The answer may mention foods or symptoms you logged. Your photo and your question are not
+              included.
             </li>
             <li>
               <strong className="text-foreground">Product analytics:</strong> PostHog receives app lifecycle and feature
@@ -65,8 +71,9 @@ const Privacy = () => {
               access, and device notification permissions are not part of the backup.
             </li>
             <li>
-              <strong className="text-foreground">Subscriptions:</strong> Apple and RevenueCat process purchase,
-              entitlement, and subscription identifiers. If advertising attribution is enabled and you grant Apple's
+              <strong className="text-foreground">Subscriptions:</strong> Apple (on iPhone) or Google Play (on Android) and RevenueCat
+              process purchase, entitlement, and subscription identifiers. If you create an account, RevenueCat also
+              receives your email address. On iPhone, if advertising attribution is enabled and you grant Apple's
               tracking permission, Meta and RevenueCat may also process device or attribution identifiers.
             </li>
           </ul>
@@ -84,7 +91,7 @@ const Privacy = () => {
             <li>You can use local logging without Cloud Backup. You choose when to upload, restore, replace, or delete a cloud copy in Settings → Cloud Backup.</li>
             <li>A cloud copy remains until you replace or delete it, or delete the account through the app. Clearing this phone or uninstalling the app does not delete your cloud backup.</li>
             <li>Clear All Data or Start Over removes GERDBuddy's app-owned local data. Deleting the app also removes its local storage.</li>
-            <li>Local deletion does not cancel an Apple subscription or automatically delete records already processed by a service provider.</li>
+            <li>Local deletion does not cancel an Apple or Google Play subscription or automatically delete records already processed by a service provider.</li>
             <li>You can email us to request help with access or deletion questions for account or service data.</li>
           </ul>
         </section>
