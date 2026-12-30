@@ -6,7 +6,7 @@ const post: BlogPost = {
   description:
     "A direct comparison of GERDBuddy and mySymptoms for acid reflux: features, prices, platforms, and an honest verdict on which app fits which person. Written by the GERDBuddy team, bias disclosed.",
   date: "2026-08-11",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-30",
   author: "GERDBuddy Team",
   category: "Lifestyle & Management",
   tags: ["GERDBuddy", "mySymptoms", "comparison", "acid reflux apps", "food diary"],
@@ -19,7 +19,7 @@ const post: BlogPost = {
 
 | | mySymptoms | GERDBuddy |
 |---|---|---|
-| US iOS monthly price | $9.99 | No monthly plan |
+| US iOS monthly price | $9.99 | $6.99 |
 | US iOS annual price | $59.99 | $34.99 |
 | Other listed plan | $39.99 for 6 months | No additional plan in this comparison |
 | Trial | 7 days advertised on the iOS listing | 3 days for eligible subscribers |
@@ -27,7 +27,7 @@ const post: BlogPost = {
 | Devices | iPhone, iPad, compatible Apple Silicon Macs, and Android | iPhone and iPad |
 | US App Store rating | 4.6/5 from 4,045 ratings | 4.4/5 from 33 ratings |
 
-GERDBuddy costs less per year. mySymptoms offers a monthly plan, which costs less up front if you only need an app for a month or two; GERDBuddy is yearly only. Free download does not necessarily mean free ongoing use. Check eligibility, renewal terms, and local pricing on your device. Sources: [mySymptoms on the App Store](https://apps.apple.com/us/app/mysymptoms-food-diary/id405231632), [mySymptoms on Google Play](https://play.google.com/store/apps/details?id=com.sglabs.mysymptoms), and [GERDBuddy on the App Store](https://apps.apple.com/us/app/gerdbuddy-acid-reflux-relief/id6756620910).
+GERDBuddy costs less per month and per year. A monthly plan costs less up front if you only need an app for a month or two. Free download does not necessarily mean free ongoing use. Check eligibility, renewal terms, and local pricing on your device. Sources: [mySymptoms on the App Store](https://apps.apple.com/us/app/mysymptoms-food-diary/id405231632), [mySymptoms on Google Play](https://play.google.com/store/apps/details?id=com.sglabs.mysymptoms), and [GERDBuddy on the App Store](https://apps.apple.com/us/app/gerdbuddy-acid-reflux-relief/id6756620910).
 
 ## Compare the workflow
 

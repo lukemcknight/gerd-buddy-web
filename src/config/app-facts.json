@@ -1,7 +1,7 @@
 {
   "_comment": "Single source of truth for machine-readable product facts. Consumed by src/pages/Index.tsx, scripts/prerender.js, and scripts/generate-llms.js so the SoftwareApplication schema, the page copy, and llms.txt can never disagree. AI assistants read these fields verbatim when asked what GERDBuddy is, what it costs, and how it is rated, so EVERY value here must be verifiable against a primary source. Never hand-edit a rating or price to something you have not just checked.",
   "_verification": {
-    "verifiedOn": "2026-12-14",
+    "verifiedOn": "2026-12-30",
     "howToReverify": [
       "name / rating / version / minimum OS: curl -s 'https://itunes.apple.com/lookup?id=6756620910&country=us'",
       "price / trial: ops/runbooks/trial-toggle.md (App Store Connect product table), cross-checked against RevenueCat (yearly_3499 carries a P3D trial)",
@@ -32,14 +32,15 @@
   "rating": {
     "value": 4.35,
     "count": 34,
-    "source": "US iTunes Lookup API, checked 2026-12-16"
+    "source": "US iTunes Lookup API, checked 2026-12-30"
   },
   "pricing": {
     "downloadPrice": "Free",
     "annualUsd": 34.99,
+    "monthlyUsd": 6.99,
     "freeTrialDays": 3,
-    "summary": "Free to download. GERDBuddy Pro is $34.99 per year after a 3-day free trial. Cancel anytime.",
-    "source": "Yearly-only plan since app 5.5.0 (App Store Connect product yearly_3499, RevenueCat offering gerd-buddy-yearly), checked 2026-12-14. New subscribers have no monthly plan."
+    "summary": "Free to download. GERDBuddy Pro is $34.99 per year or $6.99 per month after a 3-day free trial. Cancel anytime.",
+    "source": "Yearly and monthly plans, both with a 3-day trial, since app 5.7.0 (RevenueCat offering gerd-buddy-yearly-monthly: yearly_3499 and monthly_subscription_v2), checked 2026-12-30."
   },
   "featureList": [
     "Meal photos with estimated reflux risk and possible trigger ingredients",

@@ -6,12 +6,12 @@ const post: BlogPost = {
   description:
     "NoBurn vs GERDBuddy for acid reflux: features, prices, ratings, and which app fits which person. Written by the GERDBuddy team, with our bias disclosed.",
   date: "2026-12-15",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-30",
   author: "GERDBuddy Team",
   category: "Lifestyle & Management",
   tags: ["GERDBuddy", "NoBurn", "comparison", "acid reflux apps", "GERD tracker"],
   content: `
-**Disclosure:** GERDBuddy is the app we make. This comparison uses the public US App Store listings and our own product knowledge. We did not run a clinical trial or a hands-on test of every NoBurn feature. All details were checked on **December 15, 2026**.
+**Disclosure:** GERDBuddy is the app we make. This comparison uses the public US App Store listings and our own product knowledge. We did not run a clinical trial or a hands-on test of every NoBurn feature. All details were checked on **December 15, 2026**. GERDBuddy's prices were updated on December 30, 2026.
 
 **Short answer:** NoBurn has far more ratings and a longer feature list, including barcode scanning, recipes, a community, recovery plans and CSV export. GERDBuddy is more focused. It scans meals and restaurant menus, shows which foods tend to come before your symptoms, and has guided breathing for when a flare starts. Neither app diagnoses a condition or guarantees that a food is safe.
 
@@ -22,7 +22,7 @@ const post: BlogPost = {
 | Developer | Ascendant Life, LLC | Luke McKnight |
 | US App Store rating | 4.7/5 from 326 ratings | 4.4/5 from 34 ratings |
 | Download | Free | Free |
-| Paid access | "Unlimited" purchases listed at $3.99, $8.99 and $39.99; the listing does not say how often each one bills | $34.99 per year, with no monthly plan |
+| Paid access | "Unlimited" purchases listed at $3.99, $8.99 and $39.99; the listing does not say how often each one bills | $34.99 per year or $6.99 per month |
 | Trial | Free trial mentioned in the listing; length not stated | 3 days for eligible subscribers |
 | What needs a subscription | Food scanning, symptom tracking and most other features, per the listing | Continued access after the trial |
 | Devices | iPhone; the listing says it is also compatible with iPad | iPhone and iPad |
@@ -36,7 +36,7 @@ Sources: [NoBurn on the App Store](https://apps.apple.com/us/app/noburn-reflux-g
 
 ## Prices: compare the billing period
 
-GERDBuddy has one plan: $34.99 a year after a 3-day trial for eligible subscribers.
+GERDBuddy has two plans: $34.99 a year or $6.99 a month, both after a 3-day trial for eligible subscribers.
 
 NoBurn's highest listed purchase is $39.99. The App Store page labels its purchases "Unlimited" but does not say whether each one bills weekly, monthly or yearly. If $39.99 is a yearly price, GERDBuddy costs $5 less per year. Check the plan screen inside NoBurn before you compare. A free download does not mean free ongoing use for either app.
 

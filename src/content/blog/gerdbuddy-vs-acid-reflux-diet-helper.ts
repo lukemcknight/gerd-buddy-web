@@ -6,14 +6,14 @@ const post: BlogPost = {
   description:
     "Acid Reflux Diet Helper vs GERDBuddy: a free good/bad food list compared with a paid meal and menu scanner. Prices, ratings and who each app suits, with our bias disclosed.",
   date: "2026-12-16",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-30",
   author: "GERDBuddy Team",
   category: "Lifestyle & Management",
   tags: ["GERDBuddy", "Acid Reflux Diet Helper", "comparison", "acid reflux apps", "GERD diet"],
   content: `
-**Disclosure:** GERDBuddy is the app we make. This comparison uses the public US App Store listings and our own product knowledge. We did not test every feature of Acid Reflux Diet Helper. All details were checked on **December 16, 2026**.
+**Disclosure:** GERDBuddy is the app we make. This comparison uses the public US App Store listings and our own product knowledge. We did not test every feature of Acid Reflux Diet Helper. All details were checked on **December 16, 2026**. GERDBuddy's prices were updated on December 30, 2026.
 
-**Short answer:** Acid Reflux Diet Helper is a free reference app. It lists foods as good, bad or neutral for acid reflux, and you can search it or browse by category. GERDBuddy costs $34.99 a year and does a different job: you photograph your own meal or a restaurant menu, it estimates the reflux risk, and over time your logs show which foods tend to come before your symptoms. If you only want a quick list to check, the free app may be all you need.
+**Short answer:** Acid Reflux Diet Helper is a free reference app. It lists foods as good, bad or neutral for acid reflux, and you can search it or browse by category. GERDBuddy costs $34.99 a year or $6.99 a month and does a different job: you photograph your own meal or a restaurant menu, it estimates the reflux risk, and over time your logs show which foods tend to come before your symptoms. If you only want a quick list to check, the free app may be all you need.
 
 ## Acid Reflux Diet Helper and GERDBuddy side by side
 
@@ -22,7 +22,7 @@ const post: BlogPost = {
 | Developer | Appstronaut Studios | Luke McKnight |
 | On the App Store since | April 2017 | January 2026 |
 | US App Store rating | 4.7/5 from 227 ratings | 4.4/5 from 34 ratings |
-| Price | Free, with no in-app purchases listed | Free download, then $34.99 per year after a 3-day trial for eligible subscribers |
+| Price | Free, with no in-app purchases listed | Free download, then $34.99 per year or $6.99 per month after a 3-day trial for eligible subscribers |
 | Devices | iPhone and iPad | iPhone and iPad |
 | How you check a food | Search a list, or browse by category | Photograph a meal or type it in |
 | Restaurant menus | Not described in the listing | Menu scanning with lower-risk suggestions |

@@ -22,7 +22,7 @@ const post: BlogPost = {
 | mySymptoms | 4.6/5 from 4,045 ratings | Food and symptom diary, pattern analysis | $9.99/month, $39.99/6 months, or $59.99/year; iOS listing advertises a 7-day trial |
 | NoBurn | 4.8/5 from 324 ratings (checked December 15, 2026) | Reflux tracking, scanning, community | Free download with paid Unlimited purchases; billing periods are unclear in the public listing |
 | Cara Care | 4.8/5 from 4,654 ratings | IBS and low-FODMAP tracking | Free download with in-app purchases; confirm current program availability |
-| GERDBuddy | 4.4/5 from 34 ratings | Reflux logs, meal/menu scans, flare support | $34.99/year after a 3-day trial for eligible subscribers |
+| GERDBuddy | 4.4/5 from 34 ratings | Reflux logs, meal/menu scans, flare support | $34.99/year or $6.99/month after a 3-day trial for eligible subscribers |
 
 Ratings measure user feedback, not medical effectiveness. GERDBuddy has substantially fewer ratings than the other apps here.
 

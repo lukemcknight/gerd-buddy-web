@@ -6,12 +6,12 @@ const post: BlogPost = {
   description:
     "FLORA vs GERDBuddy for acid reflux: a dietitian-led program compared with a meal and menu scanner. Features, pricing, ratings and who each app suits, with our bias disclosed.",
   date: "2026-12-16",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-30",
   author: "GERDBuddy Team",
   category: "Lifestyle & Management",
   tags: ["GERDBuddy", "FLORA", "comparison", "acid reflux apps", "GERD diet"],
   content: `
-**Disclosure:** GERDBuddy is the app we make. This comparison uses the public US App Store listings and our own product knowledge. We did not test every FLORA feature. All details were checked on **December 16, 2026**.
+**Disclosure:** GERDBuddy is the app we make. This comparison uses the public US App Store listings and our own product knowledge. We did not test every FLORA feature. All details were checked on **December 16, 2026**. GERDBuddy's prices were updated on December 30, 2026.
 
 **Short answer:** FLORA is a guided program. Its listing describes lessons, recipes and meal plans, a breathing, yoga and meditation program, an AI chat and a community, all built on the approach of a registered dietitian. GERDBuddy is a tool you reach for at a meal. It scans what is on your plate or a restaurant menu, estimates the reflux risk, and shows which foods tend to come before your symptoms. If you want to be taught a plan, look at FLORA. If you want help deciding what to eat right now, look at GERDBuddy.
 
@@ -23,7 +23,7 @@ const post: BlogPost = {
 | Created by | Molly Pelletier, MS, RD, per the listing | Luke McKnight, an app developer who is not a clinician |
 | On the App Store since | May 2026 | January 2026 |
 | US App Store rating | 5.0/5 from 13 ratings | 4.4/5 from 34 ratings |
-| Price | Free download; the listing mentions a 7-day free trial, but lists no in-app purchases or prices | $34.99 per year after a 3-day trial for eligible subscribers |
+| Price | Free download; the listing mentions a 7-day free trial, but lists no in-app purchases or prices | $34.99 per year or $6.99 per month after a 3-day trial for eligible subscribers |
 | Devices | iPhone and iPad | iPhone and iPad |
 | Logging | Symptoms, meals, habits and stress | Meals and symptoms, with severity |
 | Food scanning | Not described in the listing | Meal photos with estimated reflux risk and possible trigger ingredients |
@@ -37,7 +37,7 @@ Sources: [FLORA on the App Store](https://apps.apple.com/us/app/flora-acid-reflu
 
 ## Pricing: check before the trial ends
 
-GERDBuddy has one plan: $34.99 a year after a 3-day trial for eligible subscribers.
+GERDBuddy has two plans: $34.99 a year or $6.99 a month, both after a 3-day trial for eligible subscribers.
 
 FLORA's listing invites you to try it free for 7 days, but its App Store page lists no in-app purchases, so we could not find a price there. It may be sold some other way. Look for the price and renewal terms inside the app or on FLORA's website before your trial ends.
 

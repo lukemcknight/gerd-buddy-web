@@ -6,12 +6,12 @@ const post: BlogPost = {
   description:
     "Refluxora vs GERDBuddy for GERD and LPR: features, weekly vs yearly prices, ratings, and which app fits which person. Written by the GERDBuddy team, with our bias disclosed.",
   date: "2026-12-16",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-30",
   author: "GERDBuddy Team",
   category: "Lifestyle & Management",
   tags: ["GERDBuddy", "Refluxora", "comparison", "acid reflux apps", "LPR"],
   content: `
-**Disclosure:** GERDBuddy is the app we make. This comparison uses the public US App Store listings and our own product knowledge. We did not test every Refluxora feature. All details were checked on **December 16, 2026**.
+**Disclosure:** GERDBuddy is the app we make. This comparison uses the public US App Store listings and our own product knowledge. We did not test every Refluxora feature. All details were checked on **December 16, 2026**. GERDBuddy's prices were updated on December 30, 2026.
 
 **Short answer:** Both apps are new, look at meal photos, and keep a symptom record you can bring to an appointment. Refluxora also explains photos of lab results you already have, tracks throat and voice symptoms for LPR, and works in 20 languages without an account. GERDBuddy scans restaurant menus, shows which foods tend to come before your symptoms, and has guided breathing for flares. The prices are close if you pay yearly. Refluxora's free trial comes only with its weekly plan.
 
@@ -22,7 +22,7 @@ const post: BlogPost = {
 | Developer | Valeriy Loveyko | Luke McKnight |
 | On the App Store since | June 2026 | January 2026 |
 | US App Store rating | 5.0/5 from 5 ratings | 4.4/5 from 34 ratings |
-| Paid access | $7.99 per week, or $39.99 per year | $34.99 per year, with no weekly or monthly plan |
+| Paid access | $7.99 per week, or $39.99 per year | $34.99 per year or $6.99 per month |
 | Trial | 7 days, with the weekly plan only; the yearly plan has no trial | 3 days for eligible subscribers |
 | What needs a subscription | Access to the app's tools, per the listing | Continued access after the trial |
 | Devices | iPhone and iPad | iPhone and iPad |
@@ -40,7 +40,7 @@ Sources: [Refluxora on the App Store](https://apps.apple.com/us/app/refluxora-ge
 
 Refluxora lists two plans. The weekly plan is $7.99 and comes with a 7-day free trial for eligible subscribers. Over a year that is about $415. The yearly plan is $39.99, billed at purchase, with no trial.
 
-GERDBuddy has one plan: $34.99 a year after a 3-day trial for eligible subscribers. That is $5 less than Refluxora's yearly plan.
+GERDBuddy has two plans: $34.99 a year or $6.99 a month, both after a 3-day trial for eligible subscribers. The yearly plan is $5 less than Refluxora's.
 
 If you want to try Refluxora free, you start on the weekly plan, so set a reminder to switch or cancel before it renews. For both apps, check the price screen before you confirm.
 

@@ -34,7 +34,7 @@ const AppCta = ({ title, body, placement }: AppCtaProps) => (
       Get it on the App Store
     </a>
     <p className="mt-3 text-center text-xs text-muted-foreground">
-      {APP.pricing.freeTrialDays}-day free trial for eligible subscribers, then ${APP.pricing.annualUsd}/year. {APP.devices}.
+      {APP.pricing.freeTrialDays}-day free trial for eligible subscribers, then ${APP.pricing.annualUsd}/year or ${APP.pricing.monthlyUsd}/month. {APP.devices}.
     </p>
   </aside>
 );
